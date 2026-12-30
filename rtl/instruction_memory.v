@@ -1,0 +1,20 @@
+`timescale 1ns/1ps
+
+module instruction_memory (
+    input wire [7:0] address,
+    output wire [15:0] instruction
+);
+
+    reg [15:0] memory [0:255];
+
+    assign instruction = memory[address];
+
+    integer i;
+
+    initial begin
+        for (i = 0; i < 256; i = i + 1) begin
+            memory[i] = 16'h0000;
+        end
+    end
+
+endmodule

@@ -1,0 +1,2520 @@
+{
+  "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+  "modules": {
+    "parallel_alu_bench": {
+      "attributes": {
+        "hdlname": "parallel_alu_bench",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:1.1-76.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "reset": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "start": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "a_in": {
+          "direction": "input",
+          "bits": [ 5, 6, 7, 8 ]
+        },
+        "b_in": {
+          "direction": "input",
+          "bits": [ 9, 10, 11, 12 ]
+        },
+        "alu_sel_in": {
+          "direction": "input",
+          "bits": [ 13, 14, 15 ]
+        },
+        "result_out": {
+          "direction": "output",
+          "bits": [ 16, 17, 18, 19 ]
+        },
+        "z_out": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "c_out": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "n_out": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "v_out": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "busy": {
+          "direction": "output",
+          "bits": [ 24 ]
+        },
+        "done": {
+          "direction": "output",
+          "bits": [ 25 ]
+        }
+      },
+      "cells": {
+        "$flatten\\alu.$add$/home/user/MABP-4/rtl/parallel_alu.v:29$5": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000101",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000101",
+            "Y_WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:29.24-29.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29, "0" ],
+            "B": [ 30, 31, 32, 33, "0" ],
+            "Y": [ 34, 35, 36, 37, 38 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/parallel_alu.v:32$9": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.21-32.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 39 ],
+            "B": [ 40 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/parallel_alu.v:39$14": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:39.21-39.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "B": [ 43 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/parallel_alu.v:44$15": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:44.26-44.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "B": [ 30, 31, 32, 33 ],
+            "Y": [ 45, 46, 47, 48 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/parallel_alu.v:80$19": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:80.14-80.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 50, 51, 52 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$flatten\\alu.$ge$/home/user/MABP-4/rtl/parallel_alu.v:38$11": {
+          "hide_name": 1,
+          "type": "$ge",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:38.22-38.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "B": [ 30, 31, 32, 33 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/parallel_alu.v:32$7": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.22-32.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/parallel_alu.v:59$18": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:59.26-59.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "Y": [ 56, 57, 58, 59 ]
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/parallel_alu.v:49$16": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:49.26-49.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "B": [ 30, 31, 32, 33 ],
+            "Y": [ 60, 61, 62, 63 ]
+          }
+        },
+        "$flatten\\alu.$procmux$100_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:40.16-40.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 67 ]
+          }
+        },
+        "$flatten\\alu.$procmux$101_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:33.16-33.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 68 ]
+          }
+        },
+        "$flatten\\alu.$procmux$102_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:25.23-25.23|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$flatten\\alu.$procmux$103": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000001000",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:66.16-66.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 26, 29, "0", "0", "0", "0", 54, 38 ],
+            "S": [ 70, 71, 72, 73, 74, 75, 76, 77 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$flatten\\alu.$procmux$104_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:66.16-66.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 70 ]
+          }
+        },
+        "$flatten\\alu.$procmux$105_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:60.16-60.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 71 ]
+          }
+        },
+        "$flatten\\alu.$procmux$106_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:55.16-55.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 72 ]
+          }
+        },
+        "$flatten\\alu.$procmux$107_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:50.16-50.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 73 ]
+          }
+        },
+        "$flatten\\alu.$procmux$108_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:45.16-45.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 74 ]
+          }
+        },
+        "$flatten\\alu.$procmux$109_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:40.16-40.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 75 ]
+          }
+        },
+        "$flatten\\alu.$procmux$110_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:33.16-33.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 76 ]
+          }
+        },
+        "$flatten\\alu.$procmux$111_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:25.23-25.23|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$flatten\\alu.$procmux$112": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000001000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:66.16-66.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x", "x" ],
+            "B": [ 27, 28, 29, "0", "0", 26, 27, 28, 56, 57, 58, 59, 79, 80, 81, 82, 60, 61, 62, 63, 45, 46, 47, 48, 83, 84, 85, 86, 34, 35, 36, 37 ],
+            "S": [ 87, 88, 89, 90, 91, 92, 93, 94 ],
+            "Y": [ 49, 50, 51, 52 ]
+          }
+        },
+        "$flatten\\alu.$procmux$113_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:66.16-66.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 87 ]
+          }
+        },
+        "$flatten\\alu.$procmux$114_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:60.16-60.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 88 ]
+          }
+        },
+        "$flatten\\alu.$procmux$115_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:55.16-55.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 89 ]
+          }
+        },
+        "$flatten\\alu.$procmux$116_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:50.16-50.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 90 ]
+          }
+        },
+        "$flatten\\alu.$procmux$117_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:45.16-45.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 91 ]
+          }
+        },
+        "$flatten\\alu.$procmux$118_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:40.16-40.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 92 ]
+          }
+        },
+        "$flatten\\alu.$procmux$119_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:33.16-33.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 93 ]
+          }
+        },
+        "$flatten\\alu.$procmux$120_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:25.23-25.23|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$flatten\\alu.$procmux$94": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000001000",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:66.16-66.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ "0", "0", "0", "0", "0", "0", 44, 41 ],
+            "S": [ 95, 96, 97, 98, 99, 67, 68, 69 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$flatten\\alu.$procmux$95_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:66.16-66.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 95 ]
+          }
+        },
+        "$flatten\\alu.$procmux$96_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:60.16-60.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 96 ]
+          }
+        },
+        "$flatten\\alu.$procmux$97_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:55.16-55.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 97 ]
+          }
+        },
+        "$flatten\\alu.$procmux$98_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:50.16-50.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 98 ]
+          }
+        },
+        "$flatten\\alu.$procmux$99_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:45.16-45.16|/home/user/MABP-4/rtl/parallel_alu.v:25.9-78.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 99 ]
+          }
+        },
+        "$flatten\\alu.$sub$/home/user/MABP-4/rtl/parallel_alu.v:37$10": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:37.26-37.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "B": [ 30, 31, 32, 33 ],
+            "Y": [ 83, 84, 85, 86 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:32$6": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.24-32.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 33 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:32$8": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.41-32.57"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 37 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:39$12": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:39.22-39.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 33 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:39$13": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:39.38-39.54"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 86 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:54$17": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:54.26-54.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "B": [ 30, 31, 32, 33 ],
+            "Y": [ 79, 80, 81, 82 ]
+          }
+        },
+        "$logic_and$/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56$3": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 101 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$logic_not$/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56$2": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.26-56.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$procdff$130": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 103, 104, 105, 106 ],
+            "Q": [ 16, 17, 18, 19 ]
+          }
+        },
+        "$procdff$131": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 107 ],
+            "Q": [ 20 ]
+          }
+        },
+        "$procdff$132": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 108 ],
+            "Q": [ 21 ]
+          }
+        },
+        "$procdff$133": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 109 ],
+            "Q": [ 22 ]
+          }
+        },
+        "$procdff$134": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 110 ],
+            "Q": [ 23 ]
+          }
+        },
+        "$procdff$135": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 111 ],
+            "Q": [ 24 ]
+          }
+        },
+        "$procdff$136": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 112 ],
+            "Q": [ 25 ]
+          }
+        },
+        "$procdff$137": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 113, 114, 115, 116 ],
+            "Q": [ 26, 27, 28, 29 ]
+          }
+        },
+        "$procdff$138": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 117, 118, 119, 120 ],
+            "Q": [ 30, 31, 32, 33 ]
+          }
+        },
+        "$procdff$139": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 121, 122, 123 ],
+            "Q": [ 64, 65, 66 ]
+          }
+        },
+        "$procmux$20": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 24 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$procmux$23": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "B": [ "0" ],
+            "S": [ 102 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$procmux$26": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 125 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$procmux$29": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64, 65, 66 ],
+            "B": [ 13, 14, 15 ],
+            "S": [ 102 ],
+            "Y": [ 126, 127, 128 ]
+          }
+        },
+        "$procmux$32": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126, 127, 128 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 121, 122, 123 ]
+          }
+        },
+        "$procmux$35": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, 33 ],
+            "B": [ 9, 10, 11, 12 ],
+            "S": [ 102 ],
+            "Y": [ 129, 130, 131, 132 ]
+          }
+        },
+        "$procmux$38": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129, 130, 131, 132 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 117, 118, 119, 120 ]
+          }
+        },
+        "$procmux$41": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, 28, 29 ],
+            "B": [ 5, 6, 7, 8 ],
+            "S": [ 102 ],
+            "Y": [ 133, 134, 135, 136 ]
+          }
+        },
+        "$procmux$44": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133, 134, 135, 136 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 113, 114, 115, 116 ]
+          }
+        },
+        "$procmux$46": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "B": [ "0" ],
+            "S": [ 24 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$procmux$49": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 137 ],
+            "B": [ "1" ],
+            "S": [ 102 ],
+            "Y": [ 138 ]
+          }
+        },
+        "$procmux$52": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 138 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$procmux$54": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 100 ],
+            "S": [ 24 ],
+            "Y": [ 139 ]
+          }
+        },
+        "$procmux$57": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139 ],
+            "B": [ 23 ],
+            "S": [ 102 ],
+            "Y": [ 140 ]
+          }
+        },
+        "$procmux$60": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 140 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$procmux$62": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 52 ],
+            "S": [ 24 ],
+            "Y": [ 141 ]
+          }
+        },
+        "$procmux$65": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 141 ],
+            "B": [ 22 ],
+            "S": [ 102 ],
+            "Y": [ 142 ]
+          }
+        },
+        "$procmux$68": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 142 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$procmux$70": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 78 ],
+            "S": [ 24 ],
+            "Y": [ 143 ]
+          }
+        },
+        "$procmux$73": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 143 ],
+            "B": [ 21 ],
+            "S": [ 102 ],
+            "Y": [ 144 ]
+          }
+        },
+        "$procmux$76": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 144 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$procmux$78": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 53 ],
+            "S": [ 24 ],
+            "Y": [ 145 ]
+          }
+        },
+        "$procmux$81": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 20 ],
+            "S": [ 102 ],
+            "Y": [ 146 ]
+          }
+        },
+        "$procmux$84": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 146 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$procmux$86": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.22-63.26|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:63.18-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "B": [ 49, 50, 51, 52 ],
+            "S": [ 24 ],
+            "Y": [ 147, 148, 149, 150 ]
+          }
+        },
+        "$procmux$89": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.13-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 147, 148, 149, 150 ],
+            "B": [ 16, 17, 18, 19 ],
+            "S": [ 102 ],
+            "Y": [ 151, 152, 153, 154 ]
+          }
+        },
+        "$procmux$92": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.13-39.18|/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:39.9-73.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151, 152, 153, 154 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 103, 104, 105, 106 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\a_reg[3:0]": {
+          "hide_name": 1,
+          "bits": [ 113, 114, 115, 116 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\alu_sel_reg[2:0]": {
+          "hide_name": 1,
+          "bits": [ 121, 122, 123 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\b_reg[3:0]": {
+          "hide_name": 1,
+          "bits": [ 117, 118, 119, 120 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\busy[0:0]": {
+          "hide_name": 1,
+          "bits": [ 111 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\c_out[0:0]": {
+          "hide_name": 1,
+          "bits": [ 108 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 112 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\n_out[0:0]": {
+          "hide_name": 1,
+          "bits": [ 109 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\result_out[3:0]": {
+          "hide_name": 1,
+          "bits": [ 103, 104, 105, 106 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\v_out[0:0]": {
+          "hide_name": 1,
+          "bits": [ 110 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$0\\z_out[0:0]": {
+          "hide_name": 1,
+          "bits": [ 107 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:38.5-74.8"
+          }
+        },
+        "$flatten\\alu.$add$/home/user/MABP-4/rtl/parallel_alu.v:29$5_Y": {
+          "hide_name": 1,
+          "bits": [ 34, 35, 36, 37, 38 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:29.24-29.45"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/parallel_alu.v:32$9_Y": {
+          "hide_name": 1,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.21-32.58"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/parallel_alu.v:39$14_Y": {
+          "hide_name": 1,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:39.21-39.55"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/parallel_alu.v:44$15_Y": {
+          "hide_name": 1,
+          "bits": [ 45, 46, 47, 48 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:44.26-44.31"
+          }
+        },
+        "$flatten\\alu.$ge$/home/user/MABP-4/rtl/parallel_alu.v:38$11_Y": {
+          "hide_name": 1,
+          "bits": [ 54 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:38.22-38.28"
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/parallel_alu.v:32$7_Y": {
+          "hide_name": 1,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.22-32.36"
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/parallel_alu.v:59$18_Y": {
+          "hide_name": 1,
+          "bits": [ 56, 57, 58, 59 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:59.26-59.28"
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/parallel_alu.v:49$16_Y": {
+          "hide_name": 1,
+          "bits": [ 60, 61, 62, 63 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:49.26-49.31"
+          }
+        },
+        "$flatten\\alu.$procmux$100_CMP": {
+          "hide_name": 1,
+          "bits": [ 67 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$101_CMP": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$102_CMP": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$104_CMP": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$105_CMP": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$106_CMP": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$107_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$108_CMP": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$109_CMP": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$110_CMP": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$111_CMP": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$113_CMP": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$114_CMP": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$115_CMP": {
+          "hide_name": 1,
+          "bits": [ 89 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$116_CMP": {
+          "hide_name": 1,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$117_CMP": {
+          "hide_name": 1,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$118_CMP": {
+          "hide_name": 1,
+          "bits": [ 92 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$119_CMP": {
+          "hide_name": 1,
+          "bits": [ 93 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$120_CMP": {
+          "hide_name": 1,
+          "bits": [ 94 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$95_CMP": {
+          "hide_name": 1,
+          "bits": [ 95 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$96_CMP": {
+          "hide_name": 1,
+          "bits": [ 96 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$97_CMP": {
+          "hide_name": 1,
+          "bits": [ 97 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$98_CMP": {
+          "hide_name": 1,
+          "bits": [ 98 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$99_CMP": {
+          "hide_name": 1,
+          "bits": [ 99 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$sub$/home/user/MABP-4/rtl/parallel_alu.v:37$10_Y": {
+          "hide_name": 1,
+          "bits": [ 83, 84, 85, 86 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:37.26-37.31"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:32$6_Y": {
+          "hide_name": 1,
+          "bits": [ 55 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.24-32.35"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:32$8_Y": {
+          "hide_name": 1,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:32.41-32.57"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:39$12_Y": {
+          "hide_name": 1,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:39.22-39.33"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:39$13_Y": {
+          "hide_name": 1,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:39.38-39.54"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/parallel_alu.v:54$17_Y": {
+          "hide_name": 1,
+          "bits": [ 79, 80, 81, 82 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:54.26-54.31"
+          }
+        },
+        "$logic_and$/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56$3_Y": {
+          "hide_name": 1,
+          "bits": [ 102 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.17-56.31"
+          }
+        },
+        "$logic_not$/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56$2_Y": {
+          "hide_name": 1,
+          "bits": [ 101 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:56.26-56.31"
+          }
+        },
+        "$procmux$20_Y": {
+          "hide_name": 1,
+          "bits": [ 124 ],
+          "attributes": {
+          }
+        },
+        "$procmux$23_Y": {
+          "hide_name": 1,
+          "bits": [ 125 ],
+          "attributes": {
+          }
+        },
+        "$procmux$29_Y": {
+          "hide_name": 1,
+          "bits": [ 126, 127, 128 ],
+          "attributes": {
+          }
+        },
+        "$procmux$35_Y": {
+          "hide_name": 1,
+          "bits": [ 129, 130, 131, 132 ],
+          "attributes": {
+          }
+        },
+        "$procmux$41_Y": {
+          "hide_name": 1,
+          "bits": [ 133, 134, 135, 136 ],
+          "attributes": {
+          }
+        },
+        "$procmux$46_Y": {
+          "hide_name": 1,
+          "bits": [ 137 ],
+          "attributes": {
+          }
+        },
+        "$procmux$49_Y": {
+          "hide_name": 1,
+          "bits": [ 138 ],
+          "attributes": {
+          }
+        },
+        "$procmux$54_Y": {
+          "hide_name": 1,
+          "bits": [ 139 ],
+          "attributes": {
+          }
+        },
+        "$procmux$57_Y": {
+          "hide_name": 1,
+          "bits": [ 140 ],
+          "attributes": {
+          }
+        },
+        "$procmux$62_Y": {
+          "hide_name": 1,
+          "bits": [ 141 ],
+          "attributes": {
+          }
+        },
+        "$procmux$65_Y": {
+          "hide_name": 1,
+          "bits": [ 142 ],
+          "attributes": {
+          }
+        },
+        "$procmux$70_Y": {
+          "hide_name": 1,
+          "bits": [ 143 ],
+          "attributes": {
+          }
+        },
+        "$procmux$73_Y": {
+          "hide_name": 1,
+          "bits": [ 144 ],
+          "attributes": {
+          }
+        },
+        "$procmux$78_Y": {
+          "hide_name": 1,
+          "bits": [ 145 ],
+          "attributes": {
+          }
+        },
+        "$procmux$81_Y": {
+          "hide_name": 1,
+          "bits": [ 146 ],
+          "attributes": {
+          }
+        },
+        "$procmux$86_Y": {
+          "hide_name": 1,
+          "bits": [ 147, 148, 149, 150 ],
+          "attributes": {
+          }
+        },
+        "$procmux$89_Y": {
+          "hide_name": 1,
+          "bits": [ 151, 152, 153, 154 ],
+          "attributes": {
+          }
+        },
+        "a_in": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:6.22-6.26"
+          }
+        },
+        "a_reg": {
+          "hide_name": 0,
+          "bits": [ 26, 27, 28, 29 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:20.15-20.20"
+          }
+        },
+        "alu.alu_sel": {
+          "hide_name": 0,
+          "bits": [ 64, 65, 66 ],
+          "attributes": {
+            "hdlname": "alu alu_sel",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:5.22-5.29"
+          }
+        },
+        "alu.b": {
+          "hide_name": 0,
+          "bits": [ 30, 31, 32, 33 ],
+          "attributes": {
+            "hdlname": "alu b",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:4.22-4.23"
+          }
+        },
+        "alu.c": {
+          "hide_name": 0,
+          "bits": [ 78 ],
+          "attributes": {
+            "hdlname": "alu c",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:9.16-9.17"
+          }
+        },
+        "alu.result": {
+          "hide_name": 0,
+          "bits": [ 49, 50, 51, 52 ],
+          "attributes": {
+            "hdlname": "alu result",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:7.22-7.28"
+          }
+        },
+        "alu.v": {
+          "hide_name": 0,
+          "bits": [ 100 ],
+          "attributes": {
+            "hdlname": "alu v",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:11.16-11.17"
+          }
+        },
+        "alu.z": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "hdlname": "alu z",
+            "src": "/home/user/MABP-4/rtl/parallel_alu.v:8.16-8.17"
+          }
+        },
+        "alu_sel_in": {
+          "hide_name": 0,
+          "bits": [ 13, 14, 15 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:8.22-8.32"
+          }
+        },
+        "b_in": {
+          "hide_name": 0,
+          "bits": [ 9, 10, 11, 12 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:7.22-7.26"
+          }
+        },
+        "busy": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:16.16-16.20"
+          }
+        },
+        "c_out": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:12.16-12.21"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:2.16-2.19"
+          }
+        },
+        "done": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:17.16-17.20"
+          }
+        },
+        "n_out": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:13.16-13.21"
+          }
+        },
+        "reset": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:3.16-3.21"
+          }
+        },
+        "result_out": {
+          "hide_name": 0,
+          "bits": [ 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:10.22-10.32"
+          }
+        },
+        "start": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:4.16-4.21"
+          }
+        },
+        "v_out": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:14.16-14.21"
+          }
+        },
+        "z_out": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/parallel_alu/parallel_alu_bench.v:11.16-11.21"
+          }
+        }
+      }
+    }
+  }
+}

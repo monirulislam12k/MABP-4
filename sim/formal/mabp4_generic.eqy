@@ -1,0 +1,23 @@
+[gold]
+read_verilog -formal -sv rtl/address_generation_unit.v rtl/alu_control.v rtl/alu_input_mux.v rtl/alu_output_mux.v rtl/branch_condition_unit.v rtl/control_unit.v rtl/data_memory.v rtl/flags_register.v rtl/instruction_decoder.v physical/mabp4/instruction_memory_bench.v rtl/instruction_register.v rtl/mabp4_top.v rtl/parallel_alu.v rtl/program_counter.v rtl/register_file.v rtl/serial_alu.v rtl/writeback_mux.v
+
+[gate]
+read_verilog -formal -sv sim/formal/mabp4_generic_gate.v
+
+[script]
+hierarchy -check -top mabp4_top
+proc
+flatten
+memory_map
+opt
+techmap
+opt
+check
+
+[strategy sat]
+use sat
+depth 5
+
+[strategy pdr]
+use sby
+engine abc pdr -rfi

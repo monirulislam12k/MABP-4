@@ -1,0 +1,30 @@
+DESIGN_NAME: mabp4_top
+
+VERILOG_FILES:
+  - dir::../../rtl/address_generation_unit.v
+  - dir::../../rtl/alu_control.v
+  - dir::../../rtl/alu_input_mux.v
+  - dir::../../rtl/alu_output_mux.v
+  - dir::../../rtl/branch_condition_unit.v
+  - dir::../../rtl/control_unit.v
+  - dir::../../rtl/data_memory.v
+  - dir::../../rtl/flags_register.v
+  - dir::../../rtl/instruction_decoder.v
+  - dir::instruction_memory_bench.v
+  - dir::../../rtl/instruction_register.v
+  - dir::../../rtl/mabp4_top.v
+  - dir::../../rtl/parallel_alu.v
+  - dir::../../rtl/program_counter.v
+  - dir::../../rtl/register_file.v
+  - dir::../../rtl/serial_alu.v
+  - dir::../../rtl/writeback_mux.v
+
+CLOCK_PERIOD: 20
+CLOCK_PORT: clk
+
+FP_CORE_UTIL: 35
+
+PNR_SDC_FILE: dir::impl.sdc
+SIGNOFF_SDC_FILE: dir::impl.sdc
+
+RUN_EQY: true

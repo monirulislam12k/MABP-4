@@ -1,0 +1,13 @@
+DESIGN_NAME: serial_alu_bench
+
+VERILOG_FILES:
+  - dir::../../rtl/serial_alu.v
+  - dir::serial_alu_bench.v
+
+CLOCK_PERIOD: 20
+CLOCK_PORT: clk
+
+FP_CORE_UTIL: 35
+
+PNR_SDC_FILE: dir::impl.sdc
+SIGNOFF_SDC_FILE: dir::impl.sdc

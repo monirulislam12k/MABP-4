@@ -1,0 +1,4989 @@
+{
+  "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+  "modules": {
+    "serial_alu_bench": {
+      "attributes": {
+        "hdlname": "serial_alu_bench",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:1.1-39.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "reset": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "start": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "a_in": {
+          "direction": "input",
+          "bits": [ 5, 6, 7, 8 ]
+        },
+        "b_in": {
+          "direction": "input",
+          "bits": [ 9, 10, 11, 12 ]
+        },
+        "alu_sel_in": {
+          "direction": "input",
+          "bits": [ 13, 14, 15 ]
+        },
+        "result_out": {
+          "direction": "output",
+          "bits": [ 16, 17, 18, 19 ]
+        },
+        "z_out": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "c_out": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "n_out": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "v_out": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "busy": {
+          "direction": "output",
+          "bits": [ 24 ]
+        },
+        "done": {
+          "direction": "output",
+          "bits": [ 25 ]
+        }
+      },
+      "cells": {
+        "$flatten\\alu.$add$/home/user/MABP-4/rtl/serial_alu.v:245$81": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:245.34-245.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27 ],
+            "B": [ "1" ],
+            "Y": [ 28, 29 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:144$48": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ 33, 34, 35 ],
+            "Y": [ 36, 37, 38 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:147$55": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ 39, 40, 41 ],
+            "Y": [ 42, 43, 44 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:224$76": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:224.33-225.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "B": [ 46 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:231$80": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:231.33-232.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 48 ],
+            "B": [ 49 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:52$8": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:52.14-52.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 52 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:53$9": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:53.14-53.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 54 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:54$11": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:54.14-54.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ 54 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:58$13": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:58.37-58.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 57 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:121$32": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:121.22-121.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 59 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:161$59": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27 ],
+            "B": [ "1", "1" ],
+            "Y": [ 60 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:164$60": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 64 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:170$61": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:170.30-170.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, 65 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:178$62": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 67 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:184$63": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:184.30-184.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, 65 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:193$64": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-193.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 69 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:194$65": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:194.25-194.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 70 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:195$67": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:195.25-195.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 71 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:196$69": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:196.25-196.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 72 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:203$71": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:203.30-203.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, 65 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:217$72": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:217.30-217.67"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, 74 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:221$73": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:221.29-221.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 76 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:47$4": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:47.18-47.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 77 ]
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:65$17": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:65.22-65.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$flatten\\alu.$ge$/home/user/MABP-4/rtl/serial_alu.v:143$41": {
+          "hide_name": 1,
+          "type": "$ge",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:143.9-143.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 79 ]
+          }
+        },
+        "$flatten\\alu.$logic_and$/home/user/MABP-4/rtl/serial_alu.v:113$28": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 80 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$flatten\\alu.$logic_not$/home/user/MABP-4/rtl/serial_alu.v:113$27": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.26-113.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$flatten\\alu.$logic_or$/home/user/MABP-4/rtl/serial_alu.v:193$66": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-194.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 69 ],
+            "B": [ 70 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$flatten\\alu.$logic_or$/home/user/MABP-4/rtl/serial_alu.v:193$68": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-195.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82 ],
+            "B": [ 71 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$flatten\\alu.$logic_or$/home/user/MABP-4/rtl/serial_alu.v:193$70": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83 ],
+            "B": [ 72 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$flatten\\alu.$ne$/home/user/MABP-4/rtl/serial_alu.v:142$37": {
+          "hide_name": 1,
+          "type": "$ne",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:142.5-142.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27 ],
+            "B": [ "1", "1" ],
+            "Y": [ 85 ]
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:144$45": {
+          "hide_name": 1,
+          "type": "$neg",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, "0" ],
+            "Y": [ 86, 87, 88 ]
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:144$49": {
+          "hide_name": 1,
+          "type": "$neg",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, "0" ],
+            "Y": [ 89, 90, 91 ]
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:147$52": {
+          "hide_name": 1,
+          "type": "$neg",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, "0" ],
+            "Y": [ 92, 93, 94 ]
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:147$56": {
+          "hide_name": 1,
+          "type": "$neg",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27, "0" ],
+            "Y": [ 95, 96, 97 ]
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:144$47": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 98, 99, 100 ],
+            "Y": [ 33, 34, 35 ]
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:147$54": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101, 102, 103 ],
+            "Y": [ 39, 40, 41 ]
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:231$78": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:231.34-231.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 104 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:61$16": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:61.37-61.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:144$51": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36, 37, 38 ],
+            "B": [ 106, 107, 108 ],
+            "Y": [ 109, 110, 111 ]
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:147$58": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43, 44 ],
+            "B": [ 112, 113, 114 ],
+            "Y": [ 115, 116, 117 ]
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:52$10": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:52.13-53.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 55 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:52$12": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:52.13-54.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 118 ],
+            "B": [ 56 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:59$14": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:59.37-59.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 57 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$flatten\\alu.$procdff$429": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 121 ],
+            "Q": [ 24 ]
+          }
+        },
+        "$flatten\\alu.$procdff$430": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 122 ],
+            "Q": [ 25 ]
+          }
+        },
+        "$flatten\\alu.$procdff$431": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 123, 124, 125, 126 ],
+            "Q": [ 16, 17, 18, 19 ]
+          }
+        },
+        "$flatten\\alu.$procdff$432": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 127 ],
+            "Q": [ 20 ]
+          }
+        },
+        "$flatten\\alu.$procdff$433": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 128 ],
+            "Q": [ 21 ]
+          }
+        },
+        "$flatten\\alu.$procdff$434": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 129 ],
+            "Q": [ 22 ]
+          }
+        },
+        "$flatten\\alu.$procdff$435": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 130 ],
+            "Q": [ 23 ]
+          }
+        },
+        "$flatten\\alu.$procdff$436": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 131, 132, 133, 134 ],
+            "Q": [ 51, 135, 136, 137 ]
+          }
+        },
+        "$flatten\\alu.$procdff$437": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 138, 139, 140, 141 ],
+            "Q": [ 57, 142, 143, 144 ]
+          }
+        },
+        "$flatten\\alu.$procdff$438": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 145, 146, 147 ],
+            "Q": [ 30, 31, 32 ]
+          }
+        },
+        "$flatten\\alu.$procdff$439": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 148 ],
+            "Q": [ 54 ]
+          }
+        },
+        "$flatten\\alu.$procdff$440": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 149, 150 ],
+            "Q": [ 26, 27 ]
+          }
+        },
+        "$flatten\\alu.$procdff$441": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 151 ],
+            "Q": [ 152 ]
+          }
+        },
+        "$flatten\\alu.$procdff$442": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 153 ],
+            "Q": [ 154 ]
+          }
+        },
+        "$flatten\\alu.$procdff$443": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 155, 156, 157 ],
+            "Q": [ 61, 62, 63 ]
+          }
+        },
+        "$flatten\\alu.$procdff$444": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 158 ],
+            "Q": [ 159 ]
+          }
+        },
+        "$flatten\\alu.$procdff$445": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 160 ],
+            "Q": [ 161 ]
+          }
+        },
+        "$flatten\\alu.$procmux$129": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:142.5-142.23|/home/user/MABP-4/rtl/serial_alu.v:142.1-149.4"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ 162, 163, 164 ],
+            "S": [ 85 ],
+            "Y": [ 165, 166, 167 ]
+          }
+        },
+        "$flatten\\alu.$procmux$131": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 165, 166, 167 ],
+            "S": [ 24 ],
+            "Y": [ 168, 169, 170 ]
+          }
+        },
+        "$flatten\\alu.$procmux$134": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 168, 169, 170 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 81 ],
+            "Y": [ 171, 172, 173 ]
+          }
+        },
+        "$flatten\\alu.$procmux$137": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 171, 172, 173 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 3 ],
+            "Y": [ 174, 175, 176 ]
+          }
+        },
+        "$flatten\\alu.$procmux$164": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ 174, 175, 176 ],
+            "S": [ 24 ],
+            "Y": [ 177, 178, 179 ]
+          }
+        },
+        "$flatten\\alu.$procmux$167": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 177, 178, 179 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 81 ],
+            "Y": [ 180, 181, 182 ]
+          }
+        },
+        "$flatten\\alu.$procmux$170": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 180, 181, 182 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 3 ],
+            "Y": [ 183, 184, 185 ]
+          }
+        },
+        "$flatten\\alu.$procmux$191": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 183, 184, 185 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 81 ],
+            "Y": [ 186, 187, 188 ]
+          }
+        },
+        "$flatten\\alu.$procmux$194": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 186, 187, 188 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 3 ],
+            "Y": [ 189, 190, 191 ]
+          }
+        },
+        "$flatten\\alu.$procmux$210": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 60 ],
+            "Y": [ 192 ]
+          }
+        },
+        "$flatten\\alu.$procmux$212": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 192 ],
+            "S": [ 24 ],
+            "Y": [ 193 ]
+          }
+        },
+        "$flatten\\alu.$procmux$215": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 193 ],
+            "B": [ "0" ],
+            "S": [ 81 ],
+            "Y": [ 194 ]
+          }
+        },
+        "$flatten\\alu.$procmux$218": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 194 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$flatten\\alu.$procmux$221": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 189, 190, 191 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 145, 146, 147 ]
+          }
+        },
+        "$flatten\\alu.$procmux$230": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 161 ],
+            "B": [ 5 ],
+            "S": [ 81 ],
+            "Y": [ 195 ]
+          }
+        },
+        "$flatten\\alu.$procmux$233": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 195 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 160 ]
+          }
+        },
+        "$flatten\\alu.$procmux$236": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 159 ],
+            "B": [ 51 ],
+            "S": [ 24 ],
+            "Y": [ 196 ]
+          }
+        },
+        "$flatten\\alu.$procmux$239": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 196 ],
+            "B": [ "0" ],
+            "S": [ 81 ],
+            "Y": [ 197 ]
+          }
+        },
+        "$flatten\\alu.$procmux$242": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 197 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 158 ]
+          }
+        },
+        "$flatten\\alu.$procmux$245": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ 13, 14, 15 ],
+            "S": [ 81 ],
+            "Y": [ 198, 199, 200 ]
+          }
+        },
+        "$flatten\\alu.$procmux$248": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 198, 199, 200 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 155, 156, 157 ]
+          }
+        },
+        "$flatten\\alu.$procmux$251": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 154 ],
+            "B": [ 12 ],
+            "S": [ 81 ],
+            "Y": [ 201 ]
+          }
+        },
+        "$flatten\\alu.$procmux$254": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 201 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 153 ]
+          }
+        },
+        "$flatten\\alu.$procmux$257": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 8 ],
+            "S": [ 81 ],
+            "Y": [ 202 ]
+          }
+        },
+        "$flatten\\alu.$procmux$260": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 202 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 151 ]
+          }
+        },
+        "$flatten\\alu.$procmux$264": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 29 ],
+            "B": [ 26, 27 ],
+            "S": [ 60 ],
+            "Y": [ 203, 204 ]
+          }
+        },
+        "$flatten\\alu.$procmux$266": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26, 27 ],
+            "B": [ 203, 204 ],
+            "S": [ 24 ],
+            "Y": [ 205, 206 ]
+          }
+        },
+        "$flatten\\alu.$procmux$269": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 205, 206 ],
+            "B": [ "0", "0" ],
+            "S": [ 81 ],
+            "Y": [ 207, 208 ]
+          }
+        },
+        "$flatten\\alu.$procmux$272": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 207, 208 ],
+            "B": [ "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 149, 150 ]
+          }
+        },
+        "$flatten\\alu.$procmux$275": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54 ],
+            "B": [ 119 ],
+            "S": [ 24 ],
+            "Y": [ 209 ]
+          }
+        },
+        "$flatten\\alu.$procmux$278": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209 ],
+            "B": [ 210 ],
+            "S": [ 81 ],
+            "Y": [ 211 ]
+          }
+        },
+        "$flatten\\alu.$procmux$281": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 211 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 148 ]
+          }
+        },
+        "$flatten\\alu.$procmux$284": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 142, 143, 144 ],
+            "B": [ 142, 143, 144, "0" ],
+            "S": [ 24 ],
+            "Y": [ 212, 213, 214, 215 ]
+          }
+        },
+        "$flatten\\alu.$procmux$287": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 212, 213, 214, 215 ],
+            "B": [ 9, 10, 11, 12 ],
+            "S": [ 81 ],
+            "Y": [ 216, 217, 218, 219 ]
+          }
+        },
+        "$flatten\\alu.$procmux$290": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 216, 217, 218, 219 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 138, 139, 140, 141 ]
+          }
+        },
+        "$flatten\\alu.$procmux$293": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51, 135, 136, 137 ],
+            "B": [ 135, 136, 137, "0" ],
+            "S": [ 24 ],
+            "Y": [ 220, 221, 222, 223 ]
+          }
+        },
+        "$flatten\\alu.$procmux$296": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 220, 221, 222, 223 ],
+            "B": [ 5, 6, 7, 8 ],
+            "S": [ 81 ],
+            "Y": [ 224, 225, 226, 227 ]
+          }
+        },
+        "$flatten\\alu.$procmux$299": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 224, 225, 226, 227 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 131, 132, 133, 134 ]
+          }
+        },
+        "$flatten\\alu.$procmux$304": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:221.29-221.50|/home/user/MABP-4/rtl/serial_alu.v:221.25-234.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 47 ],
+            "S": [ 76 ],
+            "Y": [ 228 ]
+          }
+        },
+        "$flatten\\alu.$procmux$307": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46|/home/user/MABP-4/rtl/serial_alu.v:192.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 228 ],
+            "B": [ "0" ],
+            "S": [ 84 ],
+            "Y": [ 229 ]
+          }
+        },
+        "$flatten\\alu.$procmux$310": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51|/home/user/MABP-4/rtl/serial_alu.v:178.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 229 ],
+            "B": [ "0" ],
+            "S": [ 67 ],
+            "Y": [ 230 ]
+          }
+        },
+        "$flatten\\alu.$procmux$313": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46|/home/user/MABP-4/rtl/serial_alu.v:164.21-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 230 ],
+            "B": [ "0" ],
+            "S": [ 64 ],
+            "Y": [ 231 ]
+          }
+        },
+        "$flatten\\alu.$procmux$315": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 231 ],
+            "S": [ 60 ],
+            "Y": [ 232 ]
+          }
+        },
+        "$flatten\\alu.$procmux$317": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 232 ],
+            "S": [ 24 ],
+            "Y": [ 233 ]
+          }
+        },
+        "$flatten\\alu.$procmux$320": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 233 ],
+            "B": [ 23 ],
+            "S": [ 81 ],
+            "Y": [ 234 ]
+          }
+        },
+        "$flatten\\alu.$procmux$323": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 234 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$flatten\\alu.$procmux$328": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46|/home/user/MABP-4/rtl/serial_alu.v:192.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "B": [ 65 ],
+            "S": [ 84 ],
+            "Y": [ 235 ]
+          }
+        },
+        "$flatten\\alu.$procmux$331": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51|/home/user/MABP-4/rtl/serial_alu.v:178.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 235 ],
+            "B": [ 65 ],
+            "S": [ 67 ],
+            "Y": [ 236 ]
+          }
+        },
+        "$flatten\\alu.$procmux$334": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46|/home/user/MABP-4/rtl/serial_alu.v:164.21-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 236 ],
+            "B": [ 65 ],
+            "S": [ 64 ],
+            "Y": [ 237 ]
+          }
+        },
+        "$flatten\\alu.$procmux$336": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 237 ],
+            "S": [ 60 ],
+            "Y": [ 238 ]
+          }
+        },
+        "$flatten\\alu.$procmux$338": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 238 ],
+            "S": [ 24 ],
+            "Y": [ 239 ]
+          }
+        },
+        "$flatten\\alu.$procmux$341": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 239 ],
+            "B": [ 22 ],
+            "S": [ 81 ],
+            "Y": [ 240 ]
+          }
+        },
+        "$flatten\\alu.$procmux$344": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 240 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$flatten\\alu.$procmux$349": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46|/home/user/MABP-4/rtl/serial_alu.v:192.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119 ],
+            "B": [ "0" ],
+            "S": [ 84 ],
+            "Y": [ 241 ]
+          }
+        },
+        "$flatten\\alu.$procmux$352": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51|/home/user/MABP-4/rtl/serial_alu.v:178.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 241 ],
+            "B": [ 161 ],
+            "S": [ 67 ],
+            "Y": [ 242 ]
+          }
+        },
+        "$flatten\\alu.$procmux$355": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46|/home/user/MABP-4/rtl/serial_alu.v:164.21-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 242 ],
+            "B": [ 51 ],
+            "S": [ 64 ],
+            "Y": [ 243 ]
+          }
+        },
+        "$flatten\\alu.$procmux$357": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 243 ],
+            "S": [ 60 ],
+            "Y": [ 244 ]
+          }
+        },
+        "$flatten\\alu.$procmux$359": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 244 ],
+            "S": [ 24 ],
+            "Y": [ 245 ]
+          }
+        },
+        "$flatten\\alu.$procmux$362": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 245 ],
+            "B": [ 21 ],
+            "S": [ 81 ],
+            "Y": [ 246 ]
+          }
+        },
+        "$flatten\\alu.$procmux$365": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 246 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$flatten\\alu.$procmux$370": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46|/home/user/MABP-4/rtl/serial_alu.v:192.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 75 ],
+            "B": [ 73 ],
+            "S": [ 84 ],
+            "Y": [ 247 ]
+          }
+        },
+        "$flatten\\alu.$procmux$373": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51|/home/user/MABP-4/rtl/serial_alu.v:178.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 247 ],
+            "B": [ 68 ],
+            "S": [ 67 ],
+            "Y": [ 248 ]
+          }
+        },
+        "$flatten\\alu.$procmux$376": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46|/home/user/MABP-4/rtl/serial_alu.v:164.21-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 248 ],
+            "B": [ 66 ],
+            "S": [ 64 ],
+            "Y": [ 249 ]
+          }
+        },
+        "$flatten\\alu.$procmux$378": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 249 ],
+            "S": [ 60 ],
+            "Y": [ 250 ]
+          }
+        },
+        "$flatten\\alu.$procmux$380": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 250 ],
+            "S": [ 24 ],
+            "Y": [ 251 ]
+          }
+        },
+        "$flatten\\alu.$procmux$383": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 251 ],
+            "B": [ 20 ],
+            "S": [ 81 ],
+            "Y": [ 252 ]
+          }
+        },
+        "$flatten\\alu.$procmux$386": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 252 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$flatten\\alu.$procmux$391": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46|/home/user/MABP-4/rtl/serial_alu.v:192.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, 74 ],
+            "B": [ 30, 31, 32, 65 ],
+            "S": [ 84 ],
+            "Y": [ 253, 254, 255, 256 ]
+          }
+        },
+        "$flatten\\alu.$procmux$394": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51|/home/user/MABP-4/rtl/serial_alu.v:178.26-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 253, 254, 255, 256 ],
+            "B": [ 30, 31, 32, 65 ],
+            "S": [ 67 ],
+            "Y": [ 257, 258, 259, 260 ]
+          }
+        },
+        "$flatten\\alu.$procmux$397": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46|/home/user/MABP-4/rtl/serial_alu.v:164.21-236.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 257, 258, 259, 260 ],
+            "B": [ 30, 31, 32, 65 ],
+            "S": [ 64 ],
+            "Y": [ 261, 262, 263, 264 ]
+          }
+        },
+        "$flatten\\alu.$procmux$399": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "B": [ 261, 262, 263, 264 ],
+            "S": [ 60 ],
+            "Y": [ 265, 266, 267, 268 ]
+          }
+        },
+        "$flatten\\alu.$procmux$401": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "B": [ 265, 266, 267, 268 ],
+            "S": [ 24 ],
+            "Y": [ 269, 270, 271, 272 ]
+          }
+        },
+        "$flatten\\alu.$procmux$404": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 269, 270, 271, 272 ],
+            "B": [ 16, 17, 18, 19 ],
+            "S": [ 81 ],
+            "Y": [ 273, 274, 275, 276 ]
+          }
+        },
+        "$flatten\\alu.$procmux$407": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 273, 274, 275, 276 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 123, 124, 125, 126 ]
+          }
+        },
+        "$flatten\\alu.$procmux$411": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39|/home/user/MABP-4/rtl/serial_alu.v:161.17-247.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "B": [ "0" ],
+            "S": [ 60 ],
+            "Y": [ 277 ]
+          }
+        },
+        "$flatten\\alu.$procmux$413": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "B": [ 277 ],
+            "S": [ 24 ],
+            "Y": [ 278 ]
+          }
+        },
+        "$flatten\\alu.$procmux$416": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 278 ],
+            "B": [ "1" ],
+            "S": [ 81 ],
+            "Y": [ 279 ]
+          }
+        },
+        "$flatten\\alu.$procmux$419": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 279 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$flatten\\alu.$procmux$422": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000110",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:66.41-66.41|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 135, 280, 105, 281, 120, 58 ],
+            "S": [ 282, 283, 284, 285, 286, 287 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$flatten\\alu.$procmux$423_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:66.41-66.41|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 282 ]
+          }
+        },
+        "$flatten\\alu.$procmux$424_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:61.44-61.44|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 283 ]
+          }
+        },
+        "$flatten\\alu.$procmux$425_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:60.56-60.56|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 284 ]
+          }
+        },
+        "$flatten\\alu.$procmux$426_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:59.56-59.56|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 285 ]
+          }
+        },
+        "$flatten\\alu.$procmux$427_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:58.56-58.56|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 286 ]
+          }
+        },
+        "$flatten\\alu.$procmux$428_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:56.27-56.27|/home/user/MABP-4/rtl/serial_alu.v:56.9-72.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 287 ]
+          }
+        },
+        "$flatten\\alu.$procmux$85": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:143.9-143.30|/home/user/MABP-4/rtl/serial_alu.v:143.5-148.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115, 116, 117 ],
+            "B": [ 109, 110, 111 ],
+            "S": [ 79 ],
+            "Y": [ 288, 289, 290 ]
+          }
+        },
+        "$flatten\\alu.$procmux$87": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:142.5-142.23|/home/user/MABP-4/rtl/serial_alu.v:142.1-149.4"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 288, 289, 290 ],
+            "S": [ 85 ],
+            "Y": [ 291, 292, 293 ]
+          }
+        },
+        "$flatten\\alu.$procmux$89": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:138.22-138.26|/home/user/MABP-4/rtl/serial_alu.v:138.18-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 291, 292, 293 ],
+            "S": [ 24 ],
+            "Y": [ 294, 295, 296 ]
+          }
+        },
+        "$flatten\\alu.$procmux$92": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31|/home/user/MABP-4/rtl/serial_alu.v:113.13-249.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 294, 295, 296 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 81 ],
+            "Y": [ 297, 298, 299 ]
+          }
+        },
+        "$flatten\\alu.$procmux$95": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:78.13-78.18|/home/user/MABP-4/rtl/serial_alu.v:78.9-251.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 297, 298, 299 ],
+            "B": [ "x", "x", "x" ],
+            "S": [ 3 ],
+            "Y": [ 162, 163, 164 ]
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:144$46": {
+          "hide_name": 1,
+          "type": "$shift",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 86, 87, 88 ],
+            "Y": [ 98, 99, 100 ]
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:144$50": {
+          "hide_name": 1,
+          "type": "$shift",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "B": [ 89, 90, 91 ],
+            "Y": [ 106, 107, 108 ]
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:147$53": {
+          "hide_name": 1,
+          "type": "$shift",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 92, 93, 94 ],
+            "Y": [ 101, 102, 103 ]
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:147$57": {
+          "hide_name": 1,
+          "type": "$shift",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "B": [ 95, 96, 97 ],
+            "Y": [ 112, 113, 114 ]
+          }
+        },
+        "$flatten\\alu.$ternary$/home/user/MABP-4/rtl/serial_alu.v:121$33": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:121.21-121.54"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 59 ],
+            "Y": [ 210 ]
+          }
+        },
+        "$flatten\\alu.$ternary$/home/user/MABP-4/rtl/serial_alu.v:65$18": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:65.21-66.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 159 ],
+            "B": [ "0" ],
+            "S": [ 78 ],
+            "Y": [ 280 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:224$74": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:224.34-224.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 154 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:225$75": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:225.34-225.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 74 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:231$77": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:231.36-231.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 154 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:232$79": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:232.34-232.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 74 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:46$5": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:46.17-47.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ 77 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:49$6": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:49.19-49.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 52 ],
+            "Y": [ 300 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:49$7": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:49.19-49.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 300 ],
+            "B": [ 54 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:60$15": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:60.37-60.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 57 ],
+            "Y": [ 281 ]
+          }
+        }
+      },
+      "netnames": {
+        "$flatten\\alu.$0$lookahead\\result_reg$19[2:0]$23": {
+          "hide_name": 1,
+          "bits": [ 145, 146, 147 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\a_shift[3:0]": {
+          "hide_name": 1,
+          "bits": [ 131, 132, 133, 134 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\alu_sel_reg[2:0]": {
+          "hide_name": 1,
+          "bits": [ 155, 156, 157 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\b_shift[3:0]": {
+          "hide_name": 1,
+          "bits": [ 138, 139, 140, 141 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\bit_count[1:0]": {
+          "hide_name": 1,
+          "bits": [ 149, 150 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\busy[0:0]": {
+          "hide_name": 1,
+          "bits": [ 121 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\carry_out[0:0]": {
+          "hide_name": 1,
+          "bits": [ 128 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\carry_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 148 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 122 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\negative[0:0]": {
+          "hide_name": 1,
+          "bits": [ 129 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\overflow[0:0]": {
+          "hide_name": 1,
+          "bits": [ 130 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\previous_bit[0:0]": {
+          "hide_name": 1,
+          "bits": [ 158 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\result[3:0]": {
+          "hide_name": 1,
+          "bits": [ 123, 124, 125, 126 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\shift_carry[0:0]": {
+          "hide_name": 1,
+          "bits": [ 160 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\sign_a[0:0]": {
+          "hide_name": 1,
+          "bits": [ 151 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\sign_b[0:0]": {
+          "hide_name": 1,
+          "bits": [ 153 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$0\\zero[0:0]": {
+          "hide_name": 1,
+          "bits": [ 127 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$2$lookahead\\result_reg$19[2:0]$31": {
+          "hide_name": 1,
+          "bits": [ 189, 190, 191 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$3$lookahead\\result_reg$19[2:0]$36": {
+          "hide_name": 1,
+          "bits": [ 183, 184, 185 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$4$lookahead\\result_reg$19[2:0]$40": {
+          "hide_name": 1,
+          "bits": [ 174, 175, 176 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$5$lookahead\\result_reg$19[2:0]$44": {
+          "hide_name": 1,
+          "bits": [ 162, 163, 164 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:76.5-253.8"
+          }
+        },
+        "$flatten\\alu.$add$/home/user/MABP-4/rtl/serial_alu.v:245$81_Y": {
+          "hide_name": 1,
+          "bits": [ 28, 29 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:245.34-245.50"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:144$48_Y": {
+          "hide_name": 1,
+          "bits": [ 36, 37, 38 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:147$55_Y": {
+          "hide_name": 1,
+          "bits": [ 42, 43, 44 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:224$76_Y": {
+          "hide_name": 1,
+          "bits": [ 47 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:224.33-225.51"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:231$80_Y": {
+          "hide_name": 1,
+          "bits": [ 50 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:231.33-232.51"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:52$8_Y": {
+          "hide_name": 1,
+          "bits": [ 53 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:52.14-52.27"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:53$9_Y": {
+          "hide_name": 1,
+          "bits": [ 55 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:53.14-53.31"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:54$11_Y": {
+          "hide_name": 1,
+          "bits": [ 56 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:54.14-54.31"
+          }
+        },
+        "$flatten\\alu.$and$/home/user/MABP-4/rtl/serial_alu.v:58$13_Y": {
+          "hide_name": 1,
+          "bits": [ 58 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:58.37-58.55"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:121$32_Y": {
+          "hide_name": 1,
+          "bits": [ 59 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:121.22-121.39"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:161$59_Y": {
+          "hide_name": 1,
+          "bits": [ 60 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:161.21-161.39"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:164$60_Y": {
+          "hide_name": 1,
+          "bits": [ 64 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:164.25-164.46"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:170$61_Y": {
+          "hide_name": 1,
+          "bits": [ 66 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:170.30-170.73"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:178$62_Y": {
+          "hide_name": 1,
+          "bits": [ 67 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:178.30-178.51"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:184$63_Y": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:184.30-184.73"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:193$64_Y": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-193.46"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:194$65_Y": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:194.25-194.46"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:195$67_Y": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:195.25-195.46"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:196$69_Y": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:196.25-196.46"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:203$71_Y": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:203.30-203.73"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:217$72_Y": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:217.30-217.67"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:221$73_Y": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:221.29-221.50"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:47$4_Y": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:47.18-47.39"
+          }
+        },
+        "$flatten\\alu.$eq$/home/user/MABP-4/rtl/serial_alu.v:65$17_Y": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:65.22-65.40"
+          }
+        },
+        "$flatten\\alu.$ge$/home/user/MABP-4/rtl/serial_alu.v:143$41_Y": {
+          "hide_name": 1,
+          "bits": [ 79 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:143.9-143.30"
+          }
+        },
+        "$flatten\\alu.$logic_and$/home/user/MABP-4/rtl/serial_alu.v:113$28_Y": {
+          "hide_name": 1,
+          "bits": [ 81 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.17-113.31"
+          }
+        },
+        "$flatten\\alu.$logic_not$/home/user/MABP-4/rtl/serial_alu.v:113$27_Y": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:113.26-113.31"
+          }
+        },
+        "$flatten\\alu.$logic_or$/home/user/MABP-4/rtl/serial_alu.v:193$66_Y": {
+          "hide_name": 1,
+          "bits": [ 82 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-194.46"
+          }
+        },
+        "$flatten\\alu.$logic_or$/home/user/MABP-4/rtl/serial_alu.v:193$68_Y": {
+          "hide_name": 1,
+          "bits": [ 83 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-195.46"
+          }
+        },
+        "$flatten\\alu.$logic_or$/home/user/MABP-4/rtl/serial_alu.v:193$70_Y": {
+          "hide_name": 1,
+          "bits": [ 84 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:193.25-196.46"
+          }
+        },
+        "$flatten\\alu.$ne$/home/user/MABP-4/rtl/serial_alu.v:142$37_Y": {
+          "hide_name": 1,
+          "bits": [ 85 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:142.5-142.23"
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:144$45_Y": {
+          "hide_name": 1,
+          "bits": [ 86, 87, 88 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:144$49_Y": {
+          "hide_name": 1,
+          "bits": [ 89, 90, 91 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:147$52_Y": {
+          "hide_name": 1,
+          "bits": [ 92, 93, 94 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$neg$/home/user/MABP-4/rtl/serial_alu.v:147$56_Y": {
+          "hide_name": 1,
+          "bits": [ 95, 96, 97 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:144$47_Y": {
+          "hide_name": 1,
+          "bits": [ 33, 34, 35 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:147$54_Y": {
+          "hide_name": 1,
+          "bits": [ 39, 40, 41 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:231$78_Y": {
+          "hide_name": 1,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:231.34-231.52"
+          }
+        },
+        "$flatten\\alu.$not$/home/user/MABP-4/rtl/serial_alu.v:61$16_Y": {
+          "hide_name": 1,
+          "bits": [ 105 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:61.37-61.43"
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:144$51_Y": {
+          "hide_name": 1,
+          "bits": [ 109, 110, 111 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:147$58_Y": {
+          "hide_name": 1,
+          "bits": [ 115, 116, 117 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:52$10_Y": {
+          "hide_name": 1,
+          "bits": [ 118 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:52.13-53.32"
+          }
+        },
+        "$flatten\\alu.$or$/home/user/MABP-4/rtl/serial_alu.v:59$14_Y": {
+          "hide_name": 1,
+          "bits": [ 120 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:59.37-59.55"
+          }
+        },
+        "$flatten\\alu.$procmux$129_Y": {
+          "hide_name": 1,
+          "bits": [ 165, 166, 167 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$131_Y": {
+          "hide_name": 1,
+          "bits": [ 168, 169, 170 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$134_Y": {
+          "hide_name": 1,
+          "bits": [ 171, 172, 173 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$164_Y": {
+          "hide_name": 1,
+          "bits": [ 177, 178, 179 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$167_Y": {
+          "hide_name": 1,
+          "bits": [ 180, 181, 182 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$191_Y": {
+          "hide_name": 1,
+          "bits": [ 186, 187, 188 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$210_Y": {
+          "hide_name": 1,
+          "bits": [ 192 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$212_Y": {
+          "hide_name": 1,
+          "bits": [ 193 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$215_Y": {
+          "hide_name": 1,
+          "bits": [ 194 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$230_Y": {
+          "hide_name": 1,
+          "bits": [ 195 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$236_Y": {
+          "hide_name": 1,
+          "bits": [ 196 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$239_Y": {
+          "hide_name": 1,
+          "bits": [ 197 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$245_Y": {
+          "hide_name": 1,
+          "bits": [ 198, 199, 200 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$251_Y": {
+          "hide_name": 1,
+          "bits": [ 201 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$257_Y": {
+          "hide_name": 1,
+          "bits": [ 202 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$264_Y": {
+          "hide_name": 1,
+          "bits": [ 203, 204 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$266_Y": {
+          "hide_name": 1,
+          "bits": [ 205, 206 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$269_Y": {
+          "hide_name": 1,
+          "bits": [ 207, 208 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$275_Y": {
+          "hide_name": 1,
+          "bits": [ 209 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$278_Y": {
+          "hide_name": 1,
+          "bits": [ 211 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$284_Y": {
+          "hide_name": 1,
+          "bits": [ 212, 213, 214, 215 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$287_Y": {
+          "hide_name": 1,
+          "bits": [ 216, 217, 218, 219 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$293_Y": {
+          "hide_name": 1,
+          "bits": [ 220, 221, 222, 223 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$296_Y": {
+          "hide_name": 1,
+          "bits": [ 224, 225, 226, 227 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$304_Y": {
+          "hide_name": 1,
+          "bits": [ 228 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$307_Y": {
+          "hide_name": 1,
+          "bits": [ 229 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$310_Y": {
+          "hide_name": 1,
+          "bits": [ 230 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$313_Y": {
+          "hide_name": 1,
+          "bits": [ 231 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$315_Y": {
+          "hide_name": 1,
+          "bits": [ 232 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$317_Y": {
+          "hide_name": 1,
+          "bits": [ 233 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$320_Y": {
+          "hide_name": 1,
+          "bits": [ 234 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$328_Y": {
+          "hide_name": 1,
+          "bits": [ 235 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$331_Y": {
+          "hide_name": 1,
+          "bits": [ 236 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$334_Y": {
+          "hide_name": 1,
+          "bits": [ 237 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$336_Y": {
+          "hide_name": 1,
+          "bits": [ 238 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$338_Y": {
+          "hide_name": 1,
+          "bits": [ 239 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$341_Y": {
+          "hide_name": 1,
+          "bits": [ 240 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$349_Y": {
+          "hide_name": 1,
+          "bits": [ 241 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$352_Y": {
+          "hide_name": 1,
+          "bits": [ 242 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$355_Y": {
+          "hide_name": 1,
+          "bits": [ 243 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$357_Y": {
+          "hide_name": 1,
+          "bits": [ 244 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$359_Y": {
+          "hide_name": 1,
+          "bits": [ 245 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$362_Y": {
+          "hide_name": 1,
+          "bits": [ 246 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$370_Y": {
+          "hide_name": 1,
+          "bits": [ 247 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$373_Y": {
+          "hide_name": 1,
+          "bits": [ 248 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$376_Y": {
+          "hide_name": 1,
+          "bits": [ 249 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$378_Y": {
+          "hide_name": 1,
+          "bits": [ 250 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$380_Y": {
+          "hide_name": 1,
+          "bits": [ 251 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$383_Y": {
+          "hide_name": 1,
+          "bits": [ 252 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$391_Y": {
+          "hide_name": 1,
+          "bits": [ 253, 254, 255, 256 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$394_Y": {
+          "hide_name": 1,
+          "bits": [ 257, 258, 259, 260 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$397_Y": {
+          "hide_name": 1,
+          "bits": [ 261, 262, 263, 264 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$399_Y": {
+          "hide_name": 1,
+          "bits": [ 265, 266, 267, 268 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$401_Y": {
+          "hide_name": 1,
+          "bits": [ 269, 270, 271, 272 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$404_Y": {
+          "hide_name": 1,
+          "bits": [ 273, 274, 275, 276 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$411_Y": {
+          "hide_name": 1,
+          "bits": [ 277 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$413_Y": {
+          "hide_name": 1,
+          "bits": [ 278 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$416_Y": {
+          "hide_name": 1,
+          "bits": [ 279 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$423_CMP": {
+          "hide_name": 1,
+          "bits": [ 282 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$424_CMP": {
+          "hide_name": 1,
+          "bits": [ 283 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$425_CMP": {
+          "hide_name": 1,
+          "bits": [ 284 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$426_CMP": {
+          "hide_name": 1,
+          "bits": [ 285 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$427_CMP": {
+          "hide_name": 1,
+          "bits": [ 286 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$428_CMP": {
+          "hide_name": 1,
+          "bits": [ 287 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$85_Y": {
+          "hide_name": 1,
+          "bits": [ 288, 289, 290 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$87_Y": {
+          "hide_name": 1,
+          "bits": [ 291, 292, 293 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$89_Y": {
+          "hide_name": 1,
+          "bits": [ 294, 295, 296 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$procmux$92_Y": {
+          "hide_name": 1,
+          "bits": [ 297, 298, 299 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:144$46_Y": {
+          "hide_name": 1,
+          "bits": [ 98, 99, 100 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:144$50_Y": {
+          "hide_name": 1,
+          "bits": [ 106, 107, 108 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:144.9-144.47"
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:147$53_Y": {
+          "hide_name": 1,
+          "bits": [ 101, 102, 103 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$shift$/home/user/MABP-4/rtl/serial_alu.v:147$57_Y": {
+          "hide_name": 1,
+          "bits": [ 112, 113, 114 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:147.9-147.41"
+          }
+        },
+        "$flatten\\alu.$ternary$/home/user/MABP-4/rtl/serial_alu.v:121$33_Y": {
+          "hide_name": 1,
+          "bits": [ 210 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:121.21-121.54"
+          }
+        },
+        "$flatten\\alu.$ternary$/home/user/MABP-4/rtl/serial_alu.v:65$18_Y": {
+          "hide_name": 1,
+          "bits": [ 280 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:65.21-66.40"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:224$74_Y": {
+          "hide_name": 1,
+          "bits": [ 45 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:224.34-224.49"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:225$75_Y": {
+          "hide_name": 1,
+          "bits": [ 46 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:225.34-225.50"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:231$77_Y": {
+          "hide_name": 1,
+          "bits": [ 104 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:231.36-231.51"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:232$79_Y": {
+          "hide_name": 1,
+          "bits": [ 49 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:232.34-232.50"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:49$6_Y": {
+          "hide_name": 1,
+          "bits": [ 300 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:49.19-49.32"
+          }
+        },
+        "$flatten\\alu.$xor$/home/user/MABP-4/rtl/serial_alu.v:60$15_Y": {
+          "hide_name": 1,
+          "bits": [ 281 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:60.37-60.55"
+          }
+        },
+        "a_in": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:6.22-6.26"
+          }
+        },
+        "alu.a_shift": {
+          "hide_name": 0,
+          "bits": [ 51, 135, 136, 137 ],
+          "attributes": {
+            "hdlname": "alu a_shift",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:19.15-19.22"
+          }
+        },
+        "alu.alu_sel_reg": {
+          "hide_name": 0,
+          "bits": [ 61, 62, 63 ],
+          "attributes": {
+            "hdlname": "alu alu_sel_reg",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:29.15-29.26"
+          }
+        },
+        "alu.b_shift": {
+          "hide_name": 0,
+          "bits": [ 57, 142, 143, 144 ],
+          "attributes": {
+            "hdlname": "alu b_shift",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:20.15-20.22"
+          }
+        },
+        "alu.bit_b": {
+          "hide_name": 0,
+          "bits": [ 52 ],
+          "attributes": {
+            "hdlname": "alu bit_b",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:32.9-32.14"
+          }
+        },
+        "alu.bit_count": {
+          "hide_name": 0,
+          "bits": [ 26, 27 ],
+          "attributes": {
+            "hdlname": "alu bit_count",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:24.15-24.24"
+          }
+        },
+        "alu.carry_reg": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "hdlname": "alu carry_reg",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:23.9-23.18"
+          }
+        },
+        "alu.next_carry": {
+          "hide_name": 0,
+          "bits": [ 119 ],
+          "attributes": {
+            "hdlname": "alu next_carry",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:34.9-34.19"
+          }
+        },
+        "alu.operation_bit": {
+          "hide_name": 0,
+          "bits": [ 65 ],
+          "attributes": {
+            "hdlname": "alu operation_bit",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:35.9-35.22"
+          }
+        },
+        "alu.previous_bit": {
+          "hide_name": 0,
+          "bits": [ 159 ],
+          "attributes": {
+            "hdlname": "alu previous_bit",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:37.9-37.21"
+          }
+        },
+        "alu.result_reg": {
+          "hide_name": 0,
+          "bits": [ 30, 31, 32 ],
+          "attributes": {
+            "hdlname": "alu result_reg",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:21.15-21.25"
+          }
+        },
+        "alu.shift_carry": {
+          "hide_name": 0,
+          "bits": [ 161 ],
+          "attributes": {
+            "hdlname": "alu shift_carry",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:38.9-38.20"
+          }
+        },
+        "alu.sign_a": {
+          "hide_name": 0,
+          "bits": [ 152 ],
+          "attributes": {
+            "hdlname": "alu sign_a",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:26.9-26.15"
+          }
+        },
+        "alu.sign_b": {
+          "hide_name": 0,
+          "bits": [ 154 ],
+          "attributes": {
+            "hdlname": "alu sign_b",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:27.9-27.15"
+          }
+        },
+        "alu.sum_bit": {
+          "hide_name": 0,
+          "bits": [ 74 ],
+          "attributes": {
+            "hdlname": "alu sum_bit",
+            "src": "/home/user/MABP-4/rtl/serial_alu.v:33.9-33.16"
+          }
+        },
+        "alu_sel_in": {
+          "hide_name": 0,
+          "bits": [ 13, 14, 15 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:8.22-8.32"
+          }
+        },
+        "b_in": {
+          "hide_name": 0,
+          "bits": [ 9, 10, 11, 12 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:7.22-7.26"
+          }
+        },
+        "busy": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:16.17-16.21"
+          }
+        },
+        "c_out": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:12.17-12.22"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:2.16-2.19"
+          }
+        },
+        "done": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:17.17-17.21"
+          }
+        },
+        "n_out": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:13.17-13.22"
+          }
+        },
+        "reset": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:3.16-3.21"
+          }
+        },
+        "result_out": {
+          "hide_name": 0,
+          "bits": [ 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:10.23-10.33"
+          }
+        },
+        "start": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:4.16-4.21"
+          }
+        },
+        "v_out": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:14.17-14.22"
+          }
+        },
+        "z_out": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/home/user/MABP-4/physical/serial_alu/serial_alu_bench.v:11.17-11.22"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+# Physical design intermediate runs
+physical/**/runs/
+
+# Formal verification generated run directories
+sim/formal/*_run/
+sim/formal/*_dec29_run/
+sim/formal/*_corrected_run/
+
+# Simulation executables
+/sim/alu_benchmark_tb
+/sim/mabp4_alu_matrix
+/sim/mabp4_alu_matrix_tb
+/sim/mabp4_basic
+/sim/mabp4_basic_tb
+/sim/mabp4_basic_wave_tb
+/sim/mabp4_branch
+/sim/mabp4_branch_conditions
+/sim/mabp4_branch_conditions_tb
+/sim/mabp4_branch_not_taken
+/sim/mabp4_branch_not_taken_tb
+/sim/mabp4_branch_tb
+/sim/mabp4_flags
+/sim/mabp4_flags_tb
+/sim/mabp4_immediate_alu
+/sim/mabp4_immediate_alu_tb
+/sim/mabp4_immediate_flags
+/sim/mabp4_immediate_flags_tb
+/sim/mabp4_isa_validation
+/sim/mabp4_isa_validation_tb
+/sim/mabp4_memory
+/sim/mabp4_memory_tb
+/sim/mabp4_mode_switch
+/sim/mabp4_mode_switch_tb
+/sim/mabp4_physical_bench
+/sim/mabp4_serial
+/sim/mabp4_serial_alu_matrix
+/sim/mabp4_serial_alu_matrix_tb
+/sim/mabp4_serial_flags
+/sim/mabp4_serial_flags_tb
+/sim/mabp4_serial_tb
+/sim/mabp4_top_compile
+/sim/mabp4_trace_tb
+/sim/parallel_alu_test
+/sim/parallel_alu_top_test
+/sim/register_file_test
+/sim/serial_alu_physical_test
+/sim/serial_alu_test
+/sim/test
+
+# Generated simulation output
+*.vcd
+*.fst
+/sim/*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.swp
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Compiled objects
+*.o
+*.out
+
+# Additional generated simulation executables
+/sim/mabp4_*
+!/sim/mabp4_trace.csv
+/sim/*_tb
+/sim/alu_benchmark_tb
+/sim/parallel_alu_test
+/sim/parallel_alu_top_test
+/sim/register_file_test
+/sim/serial_alu_test
+/sim/serial_alu_physical_test
+/sim/test
+
+# Local root artifacts
+/a.out
+/MABP4_integrated_studio.zip
+/, spec.origin if spec else NOT
